@@ -1,0 +1,3 @@
+for accuracy_vs_cumul_percent_change_tow_avg.png:
+    Global Average TIME: 7189.21777734375
+    Global Average SIZE: 2267.524169921875
